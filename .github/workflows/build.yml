@@ -251,7 +251,7 @@ jobs:
             zig-cache-${{ matrix.target }}-
       - name: Install apt packages
         if: steps.native-cache.outputs.cache-hit != 'true'
-        uses: awalsh128/cache-apt-pkgs-action@v2.0.0
+        uses: awalsh128/cache-apt-pkgs-action@v2.0.4
         with:
           # The lzop shim is C++. mingw-w64 brings only the C compilers here, so add the
           # C++ ones, in the "win32" thread model of the default C compilers.
