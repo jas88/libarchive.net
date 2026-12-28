@@ -17,7 +17,7 @@ LIBARCHIVE_PATCHES="
     libarchive-zip-zstd-end-of-entry.patch:LIBARCHIVE_NET_ZIP_ZSTD_END_OF_ENTRY
     libarchive-xar-heap-length.patch:LIBARCHIVE_NET_XAR_HEAP_LENGTH
 "
-LZ4_VERSION="1.11.1"
+LZ4_VERSION="1.12.0"
 ZSTD_VERSION="1.5.7"
 # lzokay (MIT) provides lzop support in place of the GPL-licensed liblzo2: see
 # build-lzo-shim.sh. It has no releases or tags, so it is pinned to a commit - the
@@ -35,7 +35,7 @@ MBEDTLS_VERSION="3.6.8"
 
 # SHA256 checksums for download verification
 LIBARCHIVE_SHA256="a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2"
-LZ4_SHA256="683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7"
+LZ4_SHA256="90da509d3f0e5d4c6457ab1046a32c986a8e0785ab899086df1cffbcc2220954"
 ZSTD_SHA256="eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3"
 LZOKAY_SHA256="e5314402b590e656474c0087af1f9d6fac727cb7718011791cdab8a61245a066"
 LIBXML2_SHA256="98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821"
